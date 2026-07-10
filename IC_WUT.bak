@@ -22169,7 +22169,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 5.08 0)
+				(at -7.62 2.54 0)
 				(length 2.54)
 				(name "SDA"
 					(effects
@@ -22187,7 +22187,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 2.54 0)
+				(at -7.62 5.08 0)
 				(length 2.54)
 				(name "SCL"
 					(effects
@@ -37989,7 +37989,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Texas Instrumentss"
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43254,7 +43254,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://wizwiki.net/wiki/lib/exe/fetch.php/products:w5500:w5500_ds_v109e.pdf"
+		(property "Datasheet" "https://docs.wiznet.io/pdf-viewer?file=%2Fassets%2Ffiles%2FW5500_ds_v110e-226ffec190c588b69f88d629789585e1.pdf"
 			(at 0 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)

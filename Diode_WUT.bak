@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-666"
+		(property "Footprint" "IC_WUT:SOT-666"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2336,7 +2336,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "USBLC6-2M6"
+	(symbol "USBULC6-2M6"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2417,7 +2417,7 @@
 				)
 			)
 		)
-		(symbol "USBLC6-2M6_0_1"
+		(symbol "USBULC6-2M6_0_1"
 			(rectangle
 				(start -3.048 3.048)
 				(end 3.048 -3.048)
@@ -2856,7 +2856,7 @@
 				)
 			)
 		)
-		(symbol "USBLC6-2M6_1_1"
+		(symbol "USBULC6-2M6_1_1"
 			(pin passive line
 				(at -5.08 0 0)
 				(length 2.54)
