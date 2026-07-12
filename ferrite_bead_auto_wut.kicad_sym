@@ -62,7 +62,7 @@
     (property "MPN" "BLM18AG121SN1" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "Footprint" "Inductor_SMD:L_0603_1608Metric" (at -1.778 0 90)
+    (property "Footprint" "Inductor_WUT:L_0603_1608Metric" (at -1.778 0 90)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Manufacturer" "Murata" (at 0 0 0)
