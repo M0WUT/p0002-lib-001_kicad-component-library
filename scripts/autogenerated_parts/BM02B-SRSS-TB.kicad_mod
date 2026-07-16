@@ -1,8 +1,0 @@
-(module BM02B-SRSS-TB (layer F.Cu) (tedit 6A53DB94)
-  (fp_line (start -2 -1.45) (end -2 1.45) (layer F.Fab) (width 0.1))
-  (fp_line (start -2 1.45) (end 2 1.45) (layer F.Fab) (width 0.1))
-  (fp_line (start 2 1.45) (end 2 -1.45) (layer F.Fab) (width 0.1))
-  (fp_line (start 2 -1.45) (end -2 -1.45) (layer F.Fab) (width 0.1))
-  (pad 1 smd roundrect (at 1 0) (size 0.6 1.55) (layers F.Cu F.Mask F.Paste) (roundrect_rratio 0.25))
-  (pad 2 smd roundrect (at 1.5 0) (size 0.6 1.55) (layers F.Cu F.Mask F.Paste) (roundrect_rratio 0.25))
-)
