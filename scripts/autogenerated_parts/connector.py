@@ -1,7 +1,7 @@
 from dataclasses import dataclass, field
 from enum import Enum, auto, StrEnum
 from pathlib import Path
-from typing import Optional
+from typing import Optional, Generator
 
 
 class PinNumbering(Enum):
@@ -19,6 +19,14 @@ class FillType(StrEnum):
     NONE = "none"
     OUTLINE = "outline"
     BACKGROUND = "background"
+
+
+def mils_to_mm(x: float) -> float:
+    return inch_to_mm(x / 1000)
+
+
+def inch_to_mm(x: float) -> float:
+    return 25.4 * x
 
 
 class Shape:
@@ -90,9 +98,10 @@ class Pin:
     y_pos_mm: float
     rotation_deg: float
     name: str
-    number: int
-    pin_length_mm: float = 3.81
+    number: int | str
+    pin_length_mm: float = inch_to_mm(0.15)
     electrical_type: str = "passive"
+    graphic_offset: float = 0
 
     def __post_init__(self):
         self.offset_sign = -1 if self.rotation_deg == 180 else 1
@@ -112,7 +121,12 @@ class ConnectorPin(Pin):
             Line(
                 pts=[
                     (pin_end_x, self.y_pos_mm),
-                    (pin_end_x + self.offset_sign * 0.635, self.y_pos_mm),
+                    (
+                        -1
+                        * self.offset_sign
+                        * abs(self.graphic_offset + mils_to_mm(25)),
+                        self.y_pos_mm,
+                    ),
                 ]
             )
         )
@@ -122,8 +136,7 @@ class HeaderPin(ConnectorPin):
     def __str__(self) -> str:
         return super().__str__() + str(
             Rectangle(
-                centre_x_mm=self.x_pos_mm
-                + self.offset_sign * (self.pin_length_mm + 1.27),
+                centre_x_mm=-1 * self.offset_sign * self.graphic_offset,
                 centre_y_mm=self.y_pos_mm,
                 width_mm=1.016,
                 height_mm=0.254,
@@ -137,10 +150,9 @@ class SocketPin(ConnectorPin):
     def __str__(self) -> str:
         return super().__str__() + str(
             Circle(
-                centre_x_mm=self.x_pos_mm
-                + self.offset_sign * (self.pin_length_mm + 1.27),
+                centre_x_mm=-1 * self.offset_sign * self.graphic_offset,
                 centre_y_mm=self.y_pos_mm,
-                radius_mm=0.635,
+                radius_mm=mils_to_mm(25),
             )
         )
 
@@ -171,7 +183,7 @@ class SymbolProperty:
 
 
 @dataclass
-class Symbol:
+class ConnectorSymbol:
     name: str
     manufacturer: str
     mpn: str
@@ -182,7 +194,9 @@ class Symbol:
     num_columns: int = 1
     pin_numbering: PinNumbering = PinNumbering.ODD_EVEN
     num_mounting_pins: int = 0
-    jlcpcb_order_num: Optional[str] = None
+    num_shield_pins: int = 0
+    description: str = ""
+    jlcpcb_order_num: str = ""
     refdes: str = "CN"
     symbol_pin_pitch_mm = 2.54
     hide_pin_names: bool = False
@@ -192,6 +206,12 @@ class Symbol:
         self.pins: list[Pin] = []
         self.properties: list[SymbolProperty] = []
         self.shapes: list[Shape] = []
+
+        self.total_aux_pins = self.num_mounting_pins + self.num_shield_pins
+        if self.num_mounting_pins and self.num_shield_pins:
+            # Add gap for space
+            self.total_aux_pins += 1
+
         self.generate_properties()
         self.generate_pins()
 
@@ -200,23 +220,31 @@ class Symbol:
             HeaderPin if self.connector_type == ConnectorType.HEADER else SocketPin
         )
 
+        if self.total_aux_pins == 0:
+            pin_x_pos_mm = 0
+            minimum_symbol_width = 0
+        else:
+            pin_x_pos_mm = inch_to_mm(0.1) * (3 + self.total_aux_pins // 2)
+            minimum_symbol_width = inch_to_mm(0.1) * 2 * (1 + self.total_aux_pins // 2)
+
         if self.num_columns == 1:
-            pin_x_pos_mm = 5.08
+            pin_x_pos_mm = max(pin_x_pos_mm, 5.08)
             for x in range(self.pins_per_column):
                 self.add_pin(
                     pin_cls(
                         -pin_x_pos_mm,
                         -1 * self.symbol_pin_pitch_mm * x,
                         0,
-                        f"Pin_{x+1}",
+                        "",
                         x + 1,
+                        graphic_offset=0 if self.num_columns == 1 else mils_to_mm(50),
                     )
                 )
-                minimum_symbol_width = 2.54
+                minimum_symbol_width = max(minimum_symbol_width, 2.54)
         else:
             # Dual row header
-            pin_x_pos_mm = 7.62
-            minimum_symbol_width = 5.08
+            pin_x_pos_mm = max(pin_x_pos_mm, 7.62)
+            minimum_symbol_width = max(minimum_symbol_width, 5.08)
             for x in range(self.pins_per_column):
 
                 if self.pin_numbering == PinNumbering.ODD_EVEN:
@@ -245,9 +273,10 @@ class Symbol:
                         -pin_x_pos_mm,
                         -1 * self.symbol_pin_pitch_mm * x,
                         0,
-                        f"Pin_{left_pin_number}",
+                        "",
                         left_pin_number,
                         pin_length_mm=5.08,
+                        graphic_offset=0 if self.num_columns == 1 else mils_to_mm(50),
                     )
                 )
 
@@ -256,29 +285,78 @@ class Symbol:
                         pin_x_pos_mm,
                         -1 * self.symbol_pin_pitch_mm * x,
                         180,
-                        f"Pin_{right_pin_number}",
+                        "",
                         right_pin_number,
                         pin_length_mm=5.08,
+                        graphic_offset=0 if self.num_columns == 1 else mils_to_mm(50),
                     )
                 )
 
+        # Add mounting pins
+        aux_pin_y_mm = -1 * (self.pins_per_column - 1) * self.symbol_pin_pitch_mm
+
+        if self.num_shield_pins:
+            aux_pin_y_mm -= inch_to_mm(0.5)
+        elif self.num_mounting_pins:
+            aux_pin_y_mm -= inch_to_mm(0.4)
+
+        aux_pins_start_x_mm = -1 * inch_to_mm(0.1) * ((self.total_aux_pins - 1) // 2)
+        for x in range(self.num_mounting_pins):
+            self.add_pin(
+                Pin(
+                    aux_pins_start_x_mm + x * inch_to_mm(0.1),
+                    aux_pin_y_mm,
+                    90,
+                    "MNT",
+                    f"MP{x+1}",
+                    inch_to_mm(0.15),
+                )
+            )
+
+        # Add shield pins
+        for x in range(self.num_shield_pins):
+            self.add_pin(
+                Pin(
+                    aux_pins_start_x_mm
+                    + (
+                        x
+                        + self.num_mounting_pins
+                        + (1 if self.num_mounting_pins and self.num_shield_pins else 0)
+                    )
+                    * inch_to_mm(0.1),
+                    aux_pin_y_mm,
+                    90,
+                    "SHIELD",
+                    f"SH{x+1}",
+                    inch_to_mm(0.15),
+                )
+            )
+
+        rectangle_height_mm = self.symbol_pin_pitch_mm * self.pins_per_column
+        if self.num_shield_pins:
+            rectangle_height_mm += inch_to_mm(0.3)
+        elif self.num_mounting_pins:
+            rectangle_height_mm += inch_to_mm(0.2)
         self.shapes.append(
             Rectangle(
                 0,
-                -0.5 * self.symbol_pin_pitch_mm * (self.pins_per_column - 1),
+                -1 * (0.5 * rectangle_height_mm - mils_to_mm(50)),
                 minimum_symbol_width,
-                self.symbol_pin_pitch_mm * self.pins_per_column,
+                rectangle_height_mm,
             )
         )
 
     def calculate_refdes_position(self) -> tuple[float, float]:
-        return 0, 2.54
+        if self.total_aux_pins == 0:
+            return 0, 2.54
+        else:
+            return 0, 5.08
 
     def calculate_value_position(self) -> tuple[float, float]:
-        if self.num_mounting_pins == 0:
+        if self.total_aux_pins == 0:
             return 0, -self.symbol_pin_pitch_mm * self.pins_per_column
         else:
-            raise NotImplementedError
+            return 0, 2.54
 
     def generate_properties(self) -> None:
         x, y = self.calculate_refdes_position()
@@ -306,7 +384,7 @@ class Symbol:
         MISC_PROPERTIES = {
             "Footprint": self.footprint,
             "Datasheet": self.datasheet,
-            "Description": "TODO",
+            "Description": self.description,
             "Manufacturer": self.manufacturer,
             "MPN": self.mpn,
             "JLCPCB Order #": self.jlcpcb_order_num,
@@ -354,9 +432,9 @@ class ConnectorLibrary:
     output_path: Path
 
     def __post_init__(self):
-        self.symbols: list[Symbol] = []
+        self.symbols: list[ConnectorSymbol] = []
 
-    def add_symbol(self, symbol: Symbol) -> None:
+    def add_symbol(self, symbol: ConnectorSymbol) -> None:
         self.symbols.append(symbol)
 
     def write_file(self) -> None:
@@ -364,35 +442,179 @@ class ConnectorLibrary:
         with open(self.output_path, "w+") as file:
             file.write("""(kicad_symbol_lib
 	(version 20251024)
-	(generator "kicad_symbol_editor")
+	(generator "m0wut")
 	(generator_version "10.0")\n""")
             file.write("".join([str(x) for x in self.symbols]))
             file.write("\n)")
 
 
-def main():
+def test_library():
     lib = ConnectorLibrary(
         Path(
             "C:/Users/Dan/Documents/Projects/P0002_KicadWorkflow/libraries/P0002-LIB-001_KicadComponentLibrary/Test_WUT.kicad_sym"
         )
     )
     lib.add_symbol(
-        Symbol(
+        ConnectorSymbol(
             "Test",
-            "JST",
-            "12345",
+            "Conn",
+            "02x04_HEader_IC_No_mounting",
             "test",
             "test_sheet",
             4,
             ConnectorType.HEADER,
-            hide_pin_names=True,
             num_columns=2,
             pin_numbering=PinNumbering.IC,
+            num_mounting_pins=0,
         )
     )
+
+    lib.add_symbol(
+        ConnectorSymbol(
+            "Test",
+            "Conn",
+            "02x04_Socket_IC_No_mounting",
+            "test",
+            "test_sheet",
+            4,
+            ConnectorType.SOCKET,
+            num_columns=2,
+            pin_numbering=PinNumbering.IC,
+            num_mounting_pins=0,
+        )
+    )
+
+    lib.add_symbol(
+        ConnectorSymbol(
+            "Test",
+            "Conn",
+            "01x04_HEader_No_mounting",
+            "test",
+            "test_sheet",
+            4,
+            ConnectorType.HEADER,
+            num_columns=1,
+            pin_numbering=PinNumbering.IC,
+            num_mounting_pins=0,
+        )
+    )
+
+    lib.add_symbol(
+        ConnectorSymbol(
+            "Test",
+            "Conn",
+            "01x04_Socket_No_mounting",
+            "test",
+            "test_sheet",
+            4,
+            ConnectorType.SOCKET,
+            num_columns=1,
+            pin_numbering=PinNumbering.IC,
+            num_mounting_pins=0,
+        )
+    )
+    import random
+
+    for x in range(5):
+        lib.add_symbol(
+            ConnectorSymbol(
+                "Test",
+                "Conn",
+                f"Random test {x}",
+                "test",
+                "test_sheet",
+                4,
+                ConnectorType.SOCKET,
+                num_columns=1,
+                pin_numbering=PinNumbering.IC,
+                num_mounting_pins=random.randint(0, 5),
+                num_shield_pins=random.randint(0, 5),
+            )
+        )
 
     lib.write_file()
 
 
+def add_connectors(library_dir: Path, worksheet_values: Generator):
+    standard_lib = ConnectorLibrary(library_dir / "connector_auto_wut.kicad_sym")
+    preferred_lib = ConnectorLibrary(library_dir / "aaa_connector_auto_wut.kicad_sym")
+
+    for (
+        manufacturer,
+        mpn,
+        preferred,
+        footprint,
+        height,
+        datasheet,
+        jlcpcb_order_num,
+        pins_per_row,
+        num_rows,
+        pin_numbering,
+        pitch_mm,
+        connector_type,
+        num_mounting_pins,
+        num_shield_pins,
+    ) in worksheet_values:
+
+        if manufacturer == "Manufacturer":
+            continue
+
+        pins_per_row = int(pins_per_row)
+        num_rows = int(num_rows)
+        num_mounting_pins = int(num_mounting_pins)
+        num_shield_pins = int(num_shield_pins)
+
+        # Connector Type
+        connector_type_dict = {
+            "Header": ConnectorType.HEADER,
+            "Socket": ConnectorType.SOCKET,
+        }
+        try:
+            connector_type = connector_type_dict[connector_type]
+        except KeyError:
+            raise ValueError(
+                f"Unsupported connector type: {connector_type}. Allowed values: {connector_type_dict.keys()}"
+            )
+
+        # Pin numbering
+        pin_numbering_dict = {
+            "Odd_Even": PinNumbering.ODD_EVEN,
+            "Sequential": PinNumbering.SEQUENTIAL,
+            "IC": PinNumbering.IC,
+        }
+
+        try:
+            pin_numbering = pin_numbering_dict[pin_numbering]
+        except KeyError:
+            if num_rows > 1:
+                # Only care if multi row header
+                raise ValueError(
+                    f"Unsupported pin numbering scheme: {pin_numbering}. Allowed values: {pin_numbering_dict.keys()}"
+                )
+
+        lib = preferred_lib if preferred == "Y" else standard_lib
+
+        description = f"{pitch_mm}mm pitch {num_rows}x{pins_per_row} {'header' if connector_type == ConnectorType.HEADER else 'socket'}"
+        lib.add_symbol(
+            ConnectorSymbol(
+                f"{manufacturer}_{mpn}",
+                manufacturer,
+                mpn,
+                footprint,
+                datasheet,
+                pins_per_row,
+                connector_type,
+                num_rows,
+                pin_numbering,
+                num_mounting_pins,
+                num_shield_pins,
+                description=description,
+                jlcpcb_order_num=jlcpcb_order_num,
+            )
+        )
+    standard_lib.write_file()
+    preferred_lib.write_file()
+
+
 if __name__ == "__main__":
-    main()
+    test_library()

@@ -1,0 +1,38 @@
+# Standard imports
+
+# Third party imports
+from KicadModTree import Pad, FootprintType
+
+# Local imports
+from connector import THPadInfo, generate_connector_footprint, PinArrangement
+from config import KICAD_LIBRARY_DIR
+
+
+def make_harwin_m999():
+    pad_info = THPadInfo(shape=Pad.SHAPE_CIRCLE, size_mm=[1.7, 1.7], drill_mm=1)
+    output_dir = KICAD_LIBRARY_DIR / "Connector_Harwin_M20-999_WUT.pretty"
+    output_dir.mkdir(parents=True, exist_ok=True)
+    for num_pins in range(2, 17):
+        if num_pins == 11:
+            # Only pin count that doesn't exist
+            continue
+        name = f"M20-999{num_pins:02}46"
+        output_path = output_dir / f"{name}.kicad_mod"
+        generate_connector_footprint(
+            name=name,
+            footprint_type=FootprintType.THT,
+            num_pins=num_pins,
+            outline_x_mm=num_pins * 2.54,
+            outline_y_mm=2.54,
+            pin_arrangment=PinArrangement.SINGLE_ROW,
+            pad_info=pad_info,
+            pitch_mm=2.54,
+            output_path=output_path,
+            model_path=f"${{WUT_LIBRARIES}}/Connector_Harwin_M20-999_WUT.3dshapes/Harwin_M20-999{num_pins:02}46.step",
+            model_pos_mm=[-1.27 * (num_pins - 1), 0, 0],
+            model_rotate=[-90, -0, -90],
+        )
+
+
+if __name__ == "__main__":
+    make_harwin_m999()

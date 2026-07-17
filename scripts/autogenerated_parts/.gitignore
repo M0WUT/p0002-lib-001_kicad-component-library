@@ -1,3 +1,4 @@
 kicad-footprint-generator
 .venv
 __pycache__
+test.py

@@ -1,20 +1,19 @@
 # Standard imports
-from pathlib import Path
 
 # Third party imports
 from KicadModTree import Pad, FootprintType
 
 # Local imports
-from connector import SmdPadInfo, generate_connector_footprint, PinArrangement
+from connector import SMDPadInfo, generate_connector_footprint, PinArrangement
 from config import KICAD_LIBRARY_DIR
 
 
 def make_jst_sh_vertical():
-    pad_info = SmdPadInfo(
+    pad_info = SMDPadInfo(
         shape=Pad.SHAPE_ROUNDRECT,
         size_mm=[0.6, 1.55],
     )
-    mounting_pad_info = SmdPadInfo(
+    mounting_pad_info = SMDPadInfo(
         shape=Pad.SHAPE_ROUNDRECT,
         size_mm=[1.2, 1.8],
     )

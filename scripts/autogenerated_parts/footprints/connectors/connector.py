@@ -31,7 +31,7 @@ class PadInfo:
         raise NotImplementedError
 
 
-class SmdPadInfo(PadInfo):
+class SMDPadInfo(PadInfo):
     def __init__(self, shape: str, size_mm: list[float]):
         super().__init__(Pad.TYPE_SMT, shape, size_mm, None, Pad.LAYERS_SMT)
 
@@ -46,6 +46,29 @@ class SmdPadInfo(PadInfo):
             round_radius_handler=RoundRadiusHandler(
                 radius_ratio=0.25, maximum_radius=0.25
             ),
+        )
+
+
+class THPadInfo(PadInfo):
+    def __init__(
+        self,
+        shape: str,
+        size_mm: list[float],
+        drill_mm: float,
+    ):
+        super().__init__(Pad.TYPE_THT, shape, size_mm, drill_mm, Pad.LAYERS_THT)
+        if shape != Pad.SHAPE_CIRCLE:
+            raise NotImplementedError
+
+    def generate_pad(self, pin_number: int, x_pos_mm: float, y_pos_mm: float) -> Pad:
+        return Pad(
+            number=pin_number,
+            type=self.type,
+            shape=Pad.SHAPE_RECT if pin_number == 1 else self.shape,
+            at=[x_pos_mm, y_pos_mm],
+            size=self.size_mm,
+            drill=self.drill_size_mm,
+            layers=self.layers,
         )
 
 
@@ -309,8 +332,10 @@ def generate_connector_footprint(
         footprint.append(pad_info.generate_pad(x + 1, x_pos_mm, y_pos_mm))
 
     # Mounting pads
-    for x_pos_mm, y_pos_mm in mounting_pad_pos_mm:
-        footprint.append(mounting_pad_info.generate_pad("MNT", x_pos_mm, y_pos_mm))
+    for index, (x_pos_mm, y_pos_mm) in enumerate(mounting_pad_pos_mm):
+        footprint.append(
+            mounting_pad_info.generate_pad(f"MP{index+1}", x_pos_mm, y_pos_mm)
+        )
 
     # Fab outline
     footprint.append(
@@ -366,6 +391,10 @@ def generate_connector_footprint(
             size=[ref_des_size_mm, ref_des_size_mm],
             thickness=0.15,
         )
+    )
+
+    footprint.append(
+        Text(text="${REFERENCE}", at=[0, 0], size=[1, 1], thickness=0.15, layer="F.Fab")
     )
 
     # Silkscreen pin 1 marker
