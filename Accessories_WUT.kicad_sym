@@ -732,7 +732,7 @@
 				)
 			)
 		)
-		(property "MPN" "HPS-4-2.2-2-POM-BL "
+		(property "MPN" "HPS-4-2.2-5-POM-BL "
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
