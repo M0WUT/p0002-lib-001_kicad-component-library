@@ -39912,7 +39912,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TPS2553DBV"
+	(symbol "TPS2553DBVR-1"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -39928,7 +39928,7 @@
 				)
 			)
 		)
-		(property "Value" "TI TPS2553DBV"
+		(property "Value" "TI TPS2553DBVR-1"
 			(at 1.27 -16.51 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39983,7 +39983,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS2553DBV"
+		(property "MPN" "TPS2553DBVR-1"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40005,7 +40005,7 @@
 				)
 			)
 		)
-		(symbol "TPS2553DBV_1_1"
+		(symbol "TPS2553DBVR-1_1_1"
 			(rectangle
 				(start -7.62 2.54)
 				(end 7.62 -15.24)
