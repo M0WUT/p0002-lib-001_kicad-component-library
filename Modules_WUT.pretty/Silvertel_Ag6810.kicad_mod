@@ -1,0 +1,176 @@
+(footprint "Silvertel_Ag6810"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -11 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2b166717-c029-4e98-a3c6-d6804722108b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Silvertel_Ag6810"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc0a8f85-8121-407f-ab80-4384d3a84a69")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "59842c71-afc8-4ba4-b892-095713dfde85")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c42cb758-ebcb-4f4c-9d69-7ddd95baf13c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -14.75 -10)
+		(end 14.75 10)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b51c25ea-6ecb-4125-b0a9-c2057424b736")
+	)
+	(fp_rect
+		(start -15 -10.25)
+		(end 15 10.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "40d4c004-d467-4fdf-bafd-65bfe989a8cf")
+	)
+	(fp_rect
+		(start -14.47 -9.39)
+		(end 14.47 9.39)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4fdab2b7-0acd-47d2-8cf0-2944cce109b5")
+	)
+	(fp_circle
+		(center -12.75 -7.25)
+		(end -12.55 -7.25)
+		(stroke
+			(width 0.4)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "882143be-d833-46ba-bfbe-c6539148bcc6")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3092bdfa-9d51-4c83-a3e3-2da51a926e0d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -12.7 -7.2)
+		(size 1.83 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "f3126471-0e20-4f06-9dcf-263f7cd1ef80")
+	)
+	(pad "2" smd roundrect
+		(at -12.7 7.2)
+		(size 1.83 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "6b061168-d524-424f-beb1-3d678be8d8d6")
+	)
+	(pad "3" smd roundrect
+		(at -10.16 7.2)
+		(size 1.83 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "6dc28b02-02b1-4d29-8852-15c2d5c75e2f")
+	)
+	(pad "4" smd roundrect
+		(at -7.62 7.2)
+		(size 1.83 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "f280f910-915b-43d2-8a11-84288b26f25b")
+	)
+	(pad "5" smd roundrect
+		(at 12.7 7.2)
+		(size 1.83 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "406dadae-d46d-4ce3-b005-d3aa1cc78fe0")
+	)
+	(pad "6" smd roundrect
+		(at 10.16 -7.2)
+		(size 1.83 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "e49b5bb7-1539-47fc-824a-66c7db9d63be")
+	)
+	(pad "7" smd roundrect
+		(at 12.7 -7.2)
+		(size 1.83 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "847256c8-a4f1-464d-a434-74c0743956a5")
+	)
+	(embedded_fonts no)
+	(model "${WUT_LIBRARIES}/Modules_WUT.3dshapes/Silvertel_Ag6810.stp"
+		(offset
+			(xyz -12.7 -6.6 3.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
