@@ -18760,7 +18760,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "CN"
-			(at -11.43 24.13 0)
+			(at -12.7 29.21 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -18771,7 +18771,7 @@
 			)
 		)
 		(property "Value" "ARJM11D7-502-AB-EW2"
-			(at -11.43 21.59 0)
+			(at -12.7 26.67 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -18815,7 +18815,7 @@
 			)
 		)
 		(property "Manfacturer" "Abracon"
-			(at 0 0 0)
+			(at -1.27 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -18826,6 +18826,17 @@
 			)
 		)
 		(property "MPN" "ARJM11D7-502-AB-EW2"
+			(at -1.27 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Gigabit GbE Ethernet jack"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18838,8 +18849,8 @@
 		)
 		(symbol "RJ45_Magjack_Abracon_ARJM11D7-502-AB-EW2_0_0"
 			(rectangle
-				(start -11.43 20.32)
-				(end 11.43 -44.45)
+				(start -12.7 24.13)
+				(end 10.795 -45.72)
 				(stroke
 					(width 0)
 					(type default)
@@ -18850,7 +18861,7 @@
 			)
 			(polyline
 				(pts
-					(xy -10.16 16.51) (xy -11.43 16.51)
+					(xy -11.43 20.32) (xy -12.7 20.32)
 				)
 				(stroke
 					(width 0)
@@ -18862,7 +18873,7 @@
 			)
 			(polyline
 				(pts
-					(xy -10.16 16.51) (xy -10.16 10.16)
+					(xy -11.43 20.32) (xy -11.43 8.89)
 				)
 				(stroke
 					(width 0)
@@ -18874,7 +18885,7 @@
 			)
 			(polyline
 				(pts
-					(xy -10.16 1.27) (xy -10.16 -16.51)
+					(xy -11.43 1.27) (xy -11.43 -17.78)
 				)
 				(stroke
 					(width 0)
@@ -18886,7 +18897,7 @@
 			)
 			(polyline
 				(pts
-					(xy -8.89 10.16) (xy -10.16 10.16) (xy -10.16 1.27)
+					(xy -10.16 15.24) (xy -11.43 15.24) (xy -11.43 1.27)
 				)
 				(stroke
 					(width 0)
@@ -18898,7 +18909,7 @@
 			)
 			(polyline
 				(pts
-					(xy -8.89 1.27) (xy -10.16 1.27)
+					(xy -10.16 2.54) (xy -11.43 2.54)
 				)
 				(stroke
 					(width 0)
@@ -18910,7 +18921,7 @@
 			)
 			(polyline
 				(pts
-					(xy -8.89 -7.62) (xy -10.16 -7.62)
+					(xy -10.16 -7.62) (xy -11.43 -7.62)
 				)
 				(stroke
 					(width 0)
@@ -18922,7 +18933,7 @@
 			)
 			(polyline
 				(pts
-					(xy -8.89 -16.51) (xy -10.16 -16.51)
+					(xy -10.16 -17.78) (xy -11.43 -17.78)
 				)
 				(stroke
 					(width 0)
@@ -18934,7 +18945,7 @@
 			)
 			(polyline
 				(pts
-					(xy -6.35 12.7) (xy 0 12.7)
+					(xy -7.62 15.24) (xy -1.27 15.24)
 				)
 				(stroke
 					(width 0)
@@ -18946,7 +18957,7 @@
 			)
 			(polyline
 				(pts
-					(xy -6.35 10.16) (xy -5.08 10.16) (xy -5.08 -20.32)
+					(xy -7.62 10.16) (xy -1.27 10.16)
 				)
 				(stroke
 					(width 0)
@@ -18958,7 +18969,7 @@
 			)
 			(polyline
 				(pts
-					(xy -6.35 7.62) (xy 0 7.62)
+					(xy -7.62 5.08) (xy -1.27 5.08)
 				)
 				(stroke
 					(width 0)
@@ -18970,7 +18981,7 @@
 			)
 			(polyline
 				(pts
-					(xy -6.35 3.81) (xy 0 3.81)
+					(xy -7.62 0) (xy -1.27 0)
 				)
 				(stroke
 					(width 0)
@@ -18982,7 +18993,7 @@
 			)
 			(polyline
 				(pts
-					(xy -6.35 1.27) (xy -3.81 1.27) (xy -3.81 -20.32)
+					(xy -7.62 -5.08) (xy -1.27 -5.08)
 				)
 				(stroke
 					(width 0)
@@ -18994,7 +19005,7 @@
 			)
 			(polyline
 				(pts
-					(xy -6.35 -1.27) (xy 0 -1.27)
+					(xy -7.62 -10.16) (xy -1.27 -10.16)
 				)
 				(stroke
 					(width 0)
@@ -19006,7 +19017,7 @@
 			)
 			(polyline
 				(pts
-					(xy -6.35 -5.08) (xy 0 -5.08)
+					(xy -7.62 -15.24) (xy -1.27 -15.24)
 				)
 				(stroke
 					(width 0)
@@ -19018,55 +19029,7 @@
 			)
 			(polyline
 				(pts
-					(xy -6.35 -7.62) (xy -2.54 -7.62) (xy -2.54 -20.32)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -6.35 -10.16) (xy 0 -10.16)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -6.35 -13.97) (xy 0 -13.97)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -6.35 -16.51) (xy -1.27 -16.51) (xy -1.27 -20.32)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -6.35 -19.05) (xy 0 -19.05)
+					(xy -7.62 -20.32) (xy -1.27 -20.32)
 				)
 				(stroke
 					(width 0)
@@ -19077,8 +19040,8 @@
 				)
 			)
 			(rectangle
-				(start -5.588 -20.32)
-				(end -4.572 -22.352)
+				(start -5.588 -21.59)
+				(end -4.572 -23.622)
 				(stroke
 					(width 0)
 					(type default)
@@ -19089,7 +19052,7 @@
 			)
 			(polyline
 				(pts
-					(xy -5.08 -22.352) (xy -5.08 -23.368) (xy -1.27 -23.368) (xy -1.27 -22.352)
+					(xy -5.08 -23.622) (xy -5.08 -24.638) (xy -1.27 -24.638) (xy -1.27 -23.622)
 				)
 				(stroke
 					(width 0)
@@ -19100,8 +19063,8 @@
 				)
 			)
 			(rectangle
-				(start -4.318 -20.32)
-				(end -3.302 -22.352)
+				(start -4.318 -21.59)
+				(end -3.302 -23.622)
 				(stroke
 					(width 0)
 					(type default)
@@ -19112,19 +19075,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.81 -22.352) (xy -3.81 -23.368)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 -24.13) (xy -2.54 -24.13)
+					(xy -3.81 -23.622) (xy -3.81 -24.638)
 				)
 				(stroke
 					(width 0)
@@ -19136,7 +19087,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.81 -24.511) (xy -2.54 -24.511)
+					(xy -3.81 -25.4) (xy -2.54 -25.4)
 				)
 				(stroke
 					(width 0)
@@ -19148,7 +19099,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.175 -23.368) (xy -3.175 -24.13)
+					(xy -3.81 -25.781) (xy -2.54 -25.781)
 				)
 				(stroke
 					(width 0)
@@ -19160,7 +19111,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.175 -24.511) (xy -3.175 -25.4)
+					(xy -3.175 -24.638) (xy -3.175 -25.4)
 				)
 				(stroke
 					(width 0)
@@ -19172,7 +19123,19 @@
 			)
 			(polyline
 				(pts
-					(xy -3.175 -25.4) (xy -3.175 -26.67) (xy -3.81 -26.67)
+					(xy -3.175 -25.781) (xy -3.175 -26.67)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.175 -26.67) (xy -3.175 -27.94) (xy -4.445 -27.94)
 				)
 				(stroke
 					(width 0)
@@ -19183,8 +19146,8 @@
 				)
 			)
 			(rectangle
-				(start -3.048 -20.32)
-				(end -2.032 -22.352)
+				(start -3.048 -21.59)
+				(end -2.032 -23.622)
 				(stroke
 					(width 0)
 					(type default)
@@ -19195,7 +19158,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 -22.352) (xy -2.54 -23.368)
+					(xy -2.54 -23.622) (xy -2.54 -24.638)
 				)
 				(stroke
 					(width 0)
@@ -19206,8 +19169,8 @@
 				)
 			)
 			(rectangle
-				(start -1.778 -20.32)
-				(end -0.762 -22.352)
+				(start -1.778 -21.59)
+				(end -0.762 -23.622)
 				(stroke
 					(width 0)
 					(type default)
@@ -19217,8 +19180,8 @@
 				)
 			)
 			(rectangle
-				(start 7.62 8.89)
-				(end 10.16 6.35)
+				(start 6.35 11.43)
+				(end 8.89 8.89)
 				(stroke
 					(width 0)
 					(type default)
@@ -19228,7 +19191,7 @@
 				)
 			)
 			(text "Green"
-				(at -5.08 -31.75 0)
+				(at -6.35 -31.75 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -19237,7 +19200,7 @@
 				)
 			)
 			(text "Yellow"
-				(at -5.08 -39.37 0)
+				(at -6.35 -39.37 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -19246,7 +19209,7 @@
 				)
 			)
 			(text "1"
-				(at 8.89 12.7 0)
+				(at 7.62 15.24 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -19254,7 +19217,7 @@
 				)
 			)
 			(text "2"
-				(at 8.89 7.62 0)
+				(at 7.62 10.16 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -19265,7 +19228,7 @@
 		(symbol "RJ45_Magjack_Abracon_ARJM11D7-502-AB-EW2_0_1"
 			(polyline
 				(pts
-					(xy -11.43 19.05) (xy -10.16 19.05) (xy -10.16 16.51)
+					(xy -12.7 22.86) (xy -11.43 22.86) (xy -11.43 20.32)
 				)
 				(stroke
 					(width 0)
@@ -19277,7 +19240,7 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 12.7) (xy -8.89 12.7)
+					(xy -12.7 15.24) (xy -10.16 15.24)
 				)
 				(stroke
 					(width 0)
@@ -19289,7 +19252,31 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 7.62) (xy -8.89 7.62)
+					(xy -12.7 10.16) (xy -10.16 10.16)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -10.16 -35.56) (xy -3.81 -35.56) (xy -3.81 -33.02) (xy -6.35 -33.02)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -10.16 -43.18) (xy -3.81 -43.18) (xy -3.81 -40.64) (xy -6.35 -40.64)
 				)
 				(stroke
 					(width 0)
@@ -19300,9 +19287,9 @@
 				)
 			)
 			(arc
-				(start -6.35 11.43)
-				(mid -6.9823 12.065)
-				(end -6.35 12.7)
+				(start -7.62 13.97)
+				(mid -8.2523 14.605)
+				(end -7.62 15.24)
 				(stroke
 					(width 0)
 					(type default)
@@ -19312,9 +19299,9 @@
 				)
 			)
 			(arc
-				(start -6.35 10.16)
-				(mid -6.9823 10.795)
-				(end -6.35 11.43)
+				(start -7.62 12.7)
+				(mid -8.2523 13.335)
+				(end -7.62 13.97)
 				(stroke
 					(width 0)
 					(type default)
@@ -19324,9 +19311,9 @@
 				)
 			)
 			(arc
-				(start -6.35 8.89)
-				(mid -6.9823 9.525)
-				(end -6.35 10.16)
+				(start -7.62 11.43)
+				(mid -8.2523 12.065)
+				(end -7.62 12.7)
 				(stroke
 					(width 0)
 					(type default)
@@ -19336,9 +19323,9 @@
 				)
 			)
 			(arc
-				(start -6.35 7.62)
-				(mid -6.9823 8.255)
-				(end -6.35 8.89)
+				(start -7.62 10.16)
+				(mid -8.2523 10.795)
+				(end -7.62 11.43)
 				(stroke
 					(width 0)
 					(type default)
@@ -19349,19 +19336,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.81 12.7) (xy 1.27 12.7) (xy 1.27 11.43)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 7.62) (xy 1.27 7.62) (xy 1.27 8.89)
+					(xy -5.08 15.24) (xy 0 15.24) (xy 0 13.97)
 				)
 				(stroke
 					(width 0)
@@ -19373,7 +19348,7 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 11.43) (xy 6.35 12.7) (xy 7.62 12.7)
+					(xy -5.08 10.16) (xy 0 10.16) (xy 0 11.43)
 				)
 				(stroke
 					(width 0)
@@ -19385,7 +19360,67 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 8.89) (xy 6.35 7.62) (xy 7.62 7.62)
+					(xy -5.08 -21.59) (xy -5.08 -17.78) (xy -7.62 -17.78)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 -21.59) (xy -3.81 -7.62) (xy -7.62 -7.62)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -21.59) (xy -2.54 2.54) (xy -7.62 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -21.59) (xy -1.27 12.7) (xy -7.62 12.7)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 13.97) (xy 5.08 15.24) (xy 6.35 15.24)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 11.43) (xy 5.08 10.16) (xy 6.35 10.16)
 				)
 				(stroke
 					(width 0)
@@ -19396,8 +19431,8 @@
 				)
 			)
 			(rectangle
-				(start 7.62 13.97)
-				(end 10.16 11.43)
+				(start 6.35 16.51)
+				(end 8.89 13.97)
 				(stroke
 					(width 0)
 					(type default)
@@ -19410,7 +19445,7 @@
 		(symbol "RJ45_Magjack_Abracon_ARJM11D7-502-AB-EW2_1_1"
 			(polyline
 				(pts
-					(xy -11.43 3.81) (xy -8.89 3.81)
+					(xy -12.7 5.08) (xy -10.16 5.08)
 				)
 				(stroke
 					(width 0)
@@ -19422,7 +19457,7 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 -1.27) (xy -8.89 -1.27)
+					(xy -12.7 0) (xy -10.16 0)
 				)
 				(stroke
 					(width 0)
@@ -19434,7 +19469,7 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 -5.08) (xy -8.89 -5.08)
+					(xy -12.7 -5.08) (xy -10.16 -5.08)
 				)
 				(stroke
 					(width 0)
@@ -19446,7 +19481,7 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 -10.16) (xy -8.89 -10.16)
+					(xy -12.7 -10.16) (xy -10.16 -10.16)
 				)
 				(stroke
 					(width 0)
@@ -19458,7 +19493,7 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 -13.97) (xy -8.89 -13.97)
+					(xy -12.7 -15.24) (xy -10.16 -15.24)
 				)
 				(stroke
 					(width 0)
@@ -19470,7 +19505,7 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 -19.05) (xy -8.89 -19.05)
+					(xy -12.7 -20.32) (xy -10.16 -20.32)
 				)
 				(stroke
 					(width 0)
@@ -19482,7 +19517,7 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 -30.48) (xy -7.62 -30.48)
+					(xy -12.7 -33.02) (xy -10.16 -33.02)
 				)
 				(stroke
 					(width 0)
@@ -19494,7 +19529,7 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 -34.29) (xy -7.62 -34.29)
+					(xy -12.7 -35.56) (xy -10.16 -35.56)
 				)
 				(stroke
 					(width 0)
@@ -19506,8 +19541,7 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 -38.1) (xy -7.62 -38.1) (xy -7.62 -39.37) (xy -8.89 -39.37) (xy -7.62 -40.64) (xy -6.35 -39.37)
-					(xy -7.62 -39.37)
+					(xy -12.7 -40.64) (xy -10.16 -40.64)
 				)
 				(stroke
 					(width 0)
@@ -19519,7 +19553,7 @@
 			)
 			(polyline
 				(pts
-					(xy -11.43 -41.91) (xy -7.62 -41.91) (xy -7.62 -40.64)
+					(xy -12.7 -43.18) (xy -10.16 -43.18)
 				)
 				(stroke
 					(width 0)
@@ -19530,9 +19564,9 @@
 				)
 			)
 			(arc
-				(start -8.89 12.7)
-				(mid -8.2577 12.065)
-				(end -8.89 11.43)
+				(start -10.16 15.24)
+				(mid -9.5277 14.605)
+				(end -10.16 13.97)
 				(stroke
 					(width 0)
 					(type default)
@@ -19542,9 +19576,9 @@
 				)
 			)
 			(arc
-				(start -8.89 11.43)
-				(mid -8.2577 10.795)
-				(end -8.89 10.16)
+				(start -10.16 13.97)
+				(mid -9.5277 13.335)
+				(end -10.16 12.7)
 				(stroke
 					(width 0)
 					(type default)
@@ -19554,9 +19588,9 @@
 				)
 			)
 			(arc
-				(start -8.89 10.16)
-				(mid -8.2577 9.525)
-				(end -8.89 8.89)
+				(start -10.16 12.7)
+				(mid -9.5277 12.065)
+				(end -10.16 11.43)
 				(stroke
 					(width 0)
 					(type default)
@@ -19566,9 +19600,9 @@
 				)
 			)
 			(arc
-				(start -8.89 8.89)
-				(mid -8.2577 8.255)
-				(end -8.89 7.62)
+				(start -10.16 11.43)
+				(mid -9.5277 10.795)
+				(end -10.16 10.16)
 				(stroke
 					(width 0)
 					(type default)
@@ -19578,9 +19612,9 @@
 				)
 			)
 			(arc
-				(start -8.89 3.81)
-				(mid -8.2577 3.175)
-				(end -8.89 2.54)
+				(start -10.16 5.08)
+				(mid -9.5277 4.445)
+				(end -10.16 3.81)
 				(stroke
 					(width 0)
 					(type default)
@@ -19590,9 +19624,9 @@
 				)
 			)
 			(arc
-				(start -8.89 2.54)
-				(mid -8.2577 1.905)
-				(end -8.89 1.27)
+				(start -10.16 3.81)
+				(mid -9.5277 3.175)
+				(end -10.16 2.54)
 				(stroke
 					(width 0)
 					(type default)
@@ -19602,9 +19636,9 @@
 				)
 			)
 			(arc
-				(start -8.89 1.27)
-				(mid -8.2577 0.635)
-				(end -8.89 0)
+				(start -10.16 2.54)
+				(mid -9.5277 1.905)
+				(end -10.16 1.27)
 				(stroke
 					(width 0)
 					(type default)
@@ -19614,9 +19648,9 @@
 				)
 			)
 			(arc
-				(start -8.89 0)
-				(mid -8.2577 -0.635)
-				(end -8.89 -1.27)
+				(start -10.16 1.27)
+				(mid -9.5277 0.635)
+				(end -10.16 0)
 				(stroke
 					(width 0)
 					(type default)
@@ -19626,9 +19660,9 @@
 				)
 			)
 			(arc
-				(start -8.89 -5.08)
-				(mid -8.2577 -5.715)
-				(end -8.89 -6.35)
+				(start -10.16 -5.08)
+				(mid -9.5277 -5.715)
+				(end -10.16 -6.35)
 				(stroke
 					(width 0)
 					(type default)
@@ -19638,9 +19672,9 @@
 				)
 			)
 			(arc
-				(start -8.89 -6.35)
-				(mid -8.2577 -6.985)
-				(end -8.89 -7.62)
+				(start -10.16 -6.35)
+				(mid -9.5277 -6.985)
+				(end -10.16 -7.62)
 				(stroke
 					(width 0)
 					(type default)
@@ -19650,9 +19684,9 @@
 				)
 			)
 			(arc
-				(start -8.89 -7.62)
-				(mid -8.2577 -8.255)
-				(end -8.89 -8.89)
+				(start -10.16 -7.62)
+				(mid -9.5277 -8.255)
+				(end -10.16 -8.89)
 				(stroke
 					(width 0)
 					(type default)
@@ -19662,9 +19696,9 @@
 				)
 			)
 			(arc
-				(start -8.89 -8.89)
-				(mid -8.2577 -9.525)
-				(end -8.89 -10.16)
+				(start -10.16 -8.89)
+				(mid -9.5277 -9.525)
+				(end -10.16 -10.16)
 				(stroke
 					(width 0)
 					(type default)
@@ -19674,9 +19708,9 @@
 				)
 			)
 			(arc
-				(start -8.89 -13.97)
-				(mid -8.2577 -14.605)
-				(end -8.89 -15.24)
+				(start -10.16 -15.24)
+				(mid -9.5277 -15.875)
+				(end -10.16 -16.51)
 				(stroke
 					(width 0)
 					(type default)
@@ -19686,9 +19720,9 @@
 				)
 			)
 			(arc
-				(start -8.89 -15.24)
-				(mid -8.2577 -15.875)
-				(end -8.89 -16.51)
+				(start -10.16 -16.51)
+				(mid -9.5277 -17.145)
+				(end -10.16 -17.78)
 				(stroke
 					(width 0)
 					(type default)
@@ -19698,9 +19732,9 @@
 				)
 			)
 			(arc
-				(start -8.89 -16.51)
-				(mid -8.2577 -17.145)
-				(end -8.89 -17.78)
+				(start -10.16 -17.78)
+				(mid -9.5277 -18.415)
+				(end -10.16 -19.05)
 				(stroke
 					(width 0)
 					(type default)
@@ -19710,9 +19744,9 @@
 				)
 			)
 			(arc
-				(start -8.89 -17.78)
-				(mid -8.2577 -18.415)
-				(end -8.89 -19.05)
+				(start -10.16 -19.05)
+				(mid -9.5277 -19.685)
+				(end -10.16 -20.32)
 				(stroke
 					(width 0)
 					(type default)
@@ -19723,19 +19757,7 @@
 			)
 			(polyline
 				(pts
-					(xy -8.89 -33.02) (xy -6.35 -33.02)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -8.89 -40.64) (xy -6.35 -40.64)
+					(xy -10.16 -33.02) (xy -8.89 -33.02) (xy -8.89 -34.29) (xy -7.62 -33.02) (xy -8.89 -31.75) (xy -8.89 -33.02)
 				)
 				(stroke
 					(width 0)
@@ -19747,7 +19769,7 @@
 			)
 			(polyline
 				(pts
-					(xy -7.62 -30.48) (xy -7.62 -31.75) (xy -8.89 -31.75) (xy -7.62 -33.02) (xy -6.35 -31.75) (xy -7.62 -31.75)
+					(xy -10.16 -40.64) (xy -8.89 -40.64) (xy -8.89 -41.91) (xy -7.62 -40.64) (xy -8.89 -39.37) (xy -8.89 -40.64)
 				)
 				(stroke
 					(width 0)
@@ -19759,163 +19781,7 @@
 			)
 			(polyline
 				(pts
-					(xy -7.62 -33.02) (xy -7.62 -34.29)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 2.54)
-				(mid -6.9823 3.175)
-				(end -6.35 3.81)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 1.27)
-				(mid -6.9823 1.905)
-				(end -6.35 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 0)
-				(mid -6.9823 0.635)
-				(end -6.35 1.27)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 -1.27)
-				(mid -6.9823 -0.635)
-				(end -6.35 0)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 -6.35)
-				(mid -6.9823 -5.715)
-				(end -6.35 -5.08)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 -7.62)
-				(mid -6.9823 -6.985)
-				(end -6.35 -6.35)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 -8.89)
-				(mid -6.9823 -8.255)
-				(end -6.35 -7.62)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 -10.16)
-				(mid -6.9823 -9.525)
-				(end -6.35 -8.89)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 -15.24)
-				(mid -6.9823 -14.605)
-				(end -6.35 -13.97)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 -16.51)
-				(mid -6.9823 -15.875)
-				(end -6.35 -15.24)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 -17.78)
-				(mid -6.9823 -17.145)
-				(end -6.35 -16.51)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -6.35 -19.05)
-				(mid -6.9823 -18.415)
-				(end -6.35 -17.78)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 3.81) (xy 1.27 3.81) (xy 1.27 2.54)
+					(xy -7.62 -33.02) (xy -6.35 -33.02)
 				)
 				(stroke
 					(width 0)
@@ -19927,7 +19793,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.81 -1.27) (xy 1.27 -1.27) (xy 1.27 0)
+					(xy -7.62 -34.29) (xy -7.62 -31.75)
 				)
 				(stroke
 					(width 0)
@@ -19939,7 +19805,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.81 -5.08) (xy 1.27 -5.08) (xy 1.27 -6.35)
+					(xy -7.62 -40.64) (xy -6.35 -40.64)
 				)
 				(stroke
 					(width 0)
@@ -19951,31 +19817,7 @@
 			)
 			(polyline
 				(pts
-					(xy -3.81 -10.16) (xy 1.27 -10.16) (xy 1.27 -8.89)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 -13.97) (xy 1.27 -13.97) (xy 1.27 -15.24)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 -19.05) (xy 1.27 -19.05) (xy 1.27 -17.78)
+					(xy -7.62 -41.91) (xy -7.62 -39.37)
 				)
 				(stroke
 					(width 0)
@@ -19986,8 +19828,236 @@
 				)
 			)
 			(arc
-				(start 2.54 11.43)
-				(mid 1.905 10.7977)
+				(start -7.62 3.81)
+				(mid -8.2523 4.445)
+				(end -7.62 5.08)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 2.54)
+				(mid -8.2523 3.175)
+				(end -7.62 3.81)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 1.27)
+				(mid -8.2523 1.905)
+				(end -7.62 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 0)
+				(mid -8.2523 0.635)
+				(end -7.62 1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 -6.35)
+				(mid -8.2523 -5.715)
+				(end -7.62 -5.08)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 -7.62)
+				(mid -8.2523 -6.985)
+				(end -7.62 -6.35)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 -8.89)
+				(mid -8.2523 -8.255)
+				(end -7.62 -7.62)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 -10.16)
+				(mid -8.2523 -9.525)
+				(end -7.62 -8.89)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 -16.51)
+				(mid -8.2523 -15.875)
+				(end -7.62 -15.24)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 -17.78)
+				(mid -8.2523 -17.145)
+				(end -7.62 -16.51)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 -19.05)
+				(mid -8.2523 -18.415)
+				(end -7.62 -17.78)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.62 -20.32)
+				(mid -8.2523 -19.685)
+				(end -7.62 -19.05)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 5.08) (xy 0 5.08) (xy 0 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 0) (xy 0 0) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -5.08) (xy 0 -5.08) (xy 0 -6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -10.16) (xy 0 -10.16) (xy 0 -8.89)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -15.24) (xy 0 -15.24) (xy 0 -16.51)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -20.32) (xy 0 -20.32) (xy 0 -19.05)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 13.97)
+				(mid 0.635 13.3377)
+				(end 0 13.97)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 11.43)
+				(mid 0.635 12.0623)
 				(end 1.27 11.43)
 				(stroke
 					(width 0)
@@ -19998,9 +20068,9 @@
 				)
 			)
 			(arc
-				(start 1.27 8.89)
-				(mid 1.905 9.5223)
-				(end 2.54 8.89)
+				(start 1.27 3.81)
+				(mid 0.635 3.1777)
+				(end 0 3.81)
 				(stroke
 					(width 0)
 					(type default)
@@ -20010,9 +20080,9 @@
 				)
 			)
 			(arc
-				(start 2.54 2.54)
-				(mid 1.905 1.9077)
-				(end 1.27 2.54)
+				(start 0 1.27)
+				(mid 0.635 1.9023)
+				(end 1.27 1.27)
 				(stroke
 					(width 0)
 					(type default)
@@ -20022,9 +20092,93 @@
 				)
 			)
 			(arc
-				(start 1.27 0)
-				(mid 1.905 0.6323)
-				(end 2.54 0)
+				(start 1.27 -6.35)
+				(mid 0.635 -6.9823)
+				(end 0 -6.35)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 -8.89)
+				(mid 0.635 -8.2577)
+				(end 1.27 -8.89)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 -16.51)
+				(mid 0.635 -17.1423)
+				(end 0 -16.51)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0 -19.05)
+				(mid 0.635 -18.4177)
+				(end 1.27 -19.05)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 2.54 13.97)
+				(mid 1.905 13.3377)
+				(end 1.27 13.97)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 11.43)
+				(mid 1.905 12.0623)
+				(end 2.54 11.43)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 2.54 3.81)
+				(mid 1.905 3.1777)
+				(end 1.27 3.81)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 1.27)
+				(mid 1.905 1.9023)
+				(end 2.54 1.27)
 				(stroke
 					(width 0)
 					(type default)
@@ -20058,9 +20212,9 @@
 				)
 			)
 			(arc
-				(start 2.54 -15.24)
-				(mid 1.905 -15.8723)
-				(end 1.27 -15.24)
+				(start 2.54 -16.51)
+				(mid 1.905 -17.1423)
+				(end 1.27 -16.51)
 				(stroke
 					(width 0)
 					(type default)
@@ -20070,9 +20224,9 @@
 				)
 			)
 			(arc
-				(start 1.27 -17.78)
-				(mid 1.905 -17.1477)
-				(end 2.54 -17.78)
+				(start 1.27 -19.05)
+				(mid 1.905 -18.4177)
+				(end 2.54 -19.05)
 				(stroke
 					(width 0)
 					(type default)
@@ -20082,9 +20236,9 @@
 				)
 			)
 			(arc
-				(start 3.81 11.43)
-				(mid 3.175 10.7977)
-				(end 2.54 11.43)
+				(start 3.81 13.97)
+				(mid 3.175 13.3377)
+				(end 2.54 13.97)
 				(stroke
 					(width 0)
 					(type default)
@@ -20094,9 +20248,9 @@
 				)
 			)
 			(arc
-				(start 2.54 8.89)
-				(mid 3.175 9.5223)
-				(end 3.81 8.89)
+				(start 2.54 11.43)
+				(mid 3.175 12.0623)
+				(end 3.81 11.43)
 				(stroke
 					(width 0)
 					(type default)
@@ -20106,9 +20260,9 @@
 				)
 			)
 			(arc
-				(start 3.81 2.54)
-				(mid 3.175 1.9077)
-				(end 2.54 2.54)
+				(start 3.81 3.81)
+				(mid 3.175 3.1777)
+				(end 2.54 3.81)
 				(stroke
 					(width 0)
 					(type default)
@@ -20118,9 +20272,9 @@
 				)
 			)
 			(arc
-				(start 2.54 0)
-				(mid 3.175 0.6323)
-				(end 3.81 0)
+				(start 2.54 1.27)
+				(mid 3.175 1.9023)
+				(end 3.81 1.27)
 				(stroke
 					(width 0)
 					(type default)
@@ -20154,9 +20308,9 @@
 				)
 			)
 			(arc
-				(start 3.81 -15.24)
-				(mid 3.175 -15.8723)
-				(end 2.54 -15.24)
+				(start 3.81 -16.51)
+				(mid 3.175 -17.1423)
+				(end 2.54 -16.51)
 				(stroke
 					(width 0)
 					(type default)
@@ -20166,9 +20320,9 @@
 				)
 			)
 			(arc
-				(start 2.54 -17.78)
-				(mid 3.175 -17.1477)
-				(end 3.81 -17.78)
+				(start 2.54 -19.05)
+				(mid 3.175 -18.4177)
+				(end 3.81 -19.05)
 				(stroke
 					(width 0)
 					(type default)
@@ -20178,9 +20332,9 @@
 				)
 			)
 			(arc
-				(start 5.08 11.43)
-				(mid 4.445 10.7977)
-				(end 3.81 11.43)
+				(start 5.08 13.97)
+				(mid 4.445 13.3377)
+				(end 3.81 13.97)
 				(stroke
 					(width 0)
 					(type default)
@@ -20190,9 +20344,9 @@
 				)
 			)
 			(arc
-				(start 3.81 8.89)
-				(mid 4.445 9.5223)
-				(end 5.08 8.89)
+				(start 3.81 11.43)
+				(mid 4.445 12.0623)
+				(end 5.08 11.43)
 				(stroke
 					(width 0)
 					(type default)
@@ -20202,9 +20356,9 @@
 				)
 			)
 			(arc
-				(start 5.08 2.54)
-				(mid 4.445 1.9077)
-				(end 3.81 2.54)
+				(start 5.08 3.81)
+				(mid 4.445 3.1777)
+				(end 3.81 3.81)
 				(stroke
 					(width 0)
 					(type default)
@@ -20214,9 +20368,9 @@
 				)
 			)
 			(arc
-				(start 3.81 0)
-				(mid 4.445 0.6323)
-				(end 5.08 0)
+				(start 3.81 1.27)
+				(mid 4.445 1.9023)
+				(end 5.08 1.27)
 				(stroke
 					(width 0)
 					(type default)
@@ -20250,9 +20404,9 @@
 				)
 			)
 			(arc
-				(start 5.08 -15.24)
-				(mid 4.445 -15.8723)
-				(end 3.81 -15.24)
+				(start 5.08 -16.51)
+				(mid 4.445 -17.1423)
+				(end 3.81 -16.51)
 				(stroke
 					(width 0)
 					(type default)
@@ -20262,105 +20416,9 @@
 				)
 			)
 			(arc
-				(start 3.81 -17.78)
-				(mid 4.445 -17.1477)
-				(end 5.08 -17.78)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 6.35 11.43)
-				(mid 5.715 10.7977)
-				(end 5.08 11.43)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 5.08 8.89)
-				(mid 5.715 9.5223)
-				(end 6.35 8.89)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 6.35 2.54)
-				(mid 5.715 1.9077)
-				(end 5.08 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 5.08 0)
-				(mid 5.715 0.6323)
-				(end 6.35 0)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 6.35 -6.35)
-				(mid 5.715 -6.9823)
-				(end 5.08 -6.35)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 5.08 -8.89)
-				(mid 5.715 -8.2577)
-				(end 6.35 -8.89)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 6.35 -15.24)
-				(mid 5.715 -15.8723)
-				(end 5.08 -15.24)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 5.08 -17.78)
-				(mid 5.715 -17.1477)
-				(end 6.35 -17.78)
+				(start 3.81 -19.05)
+				(mid 4.445 -18.4177)
+				(end 5.08 -19.05)
 				(stroke
 					(width 0)
 					(type default)
@@ -20371,7 +20429,7 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 2.54) (xy 6.35 3.81) (xy 7.62 3.81)
+					(xy 5.08 3.81) (xy 5.08 5.08) (xy 6.35 5.08)
 				)
 				(stroke
 					(width 0)
@@ -20383,7 +20441,7 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 0) (xy 6.35 -1.27) (xy 7.62 -1.27)
+					(xy 5.08 1.27) (xy 5.08 0) (xy 6.35 0)
 				)
 				(stroke
 					(width 0)
@@ -20395,7 +20453,7 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 -6.35) (xy 6.35 -5.08) (xy 7.62 -5.08)
+					(xy 5.08 -6.35) (xy 5.08 -5.08) (xy 6.35 -5.08)
 				)
 				(stroke
 					(width 0)
@@ -20407,7 +20465,7 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 -8.89) (xy 6.35 -10.16) (xy 7.62 -10.16)
+					(xy 5.08 -8.89) (xy 5.08 -10.16) (xy 6.35 -10.16)
 				)
 				(stroke
 					(width 0)
@@ -20419,7 +20477,7 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 -15.24) (xy 6.35 -13.97) (xy 7.62 -13.97)
+					(xy 5.08 -16.51) (xy 5.08 -15.24) (xy 6.35 -15.24)
 				)
 				(stroke
 					(width 0)
@@ -20431,7 +20489,7 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 -17.78) (xy 6.35 -19.05) (xy 7.62 -19.05)
+					(xy 5.08 -19.05) (xy 5.08 -20.32) (xy 6.35 -20.32)
 				)
 				(stroke
 					(width 0)
@@ -20442,8 +20500,8 @@
 				)
 			)
 			(rectangle
-				(start 7.62 5.08)
-				(end 10.16 2.54)
+				(start 6.35 6.35)
+				(end 8.89 3.81)
 				(stroke
 					(width 0)
 					(type default)
@@ -20453,8 +20511,8 @@
 				)
 			)
 			(rectangle
-				(start 7.62 0)
-				(end 10.16 -2.54)
+				(start 6.35 1.27)
+				(end 8.89 -1.27)
 				(stroke
 					(width 0)
 					(type default)
@@ -20464,8 +20522,8 @@
 				)
 			)
 			(rectangle
-				(start 7.62 -3.81)
-				(end 10.16 -6.35)
+				(start 6.35 -3.81)
+				(end 8.89 -6.35)
 				(stroke
 					(width 0)
 					(type default)
@@ -20475,8 +20533,8 @@
 				)
 			)
 			(rectangle
-				(start 7.62 -8.89)
-				(end 10.16 -11.43)
+				(start 6.35 -8.89)
+				(end 8.89 -11.43)
 				(stroke
 					(width 0)
 					(type default)
@@ -20486,8 +20544,8 @@
 				)
 			)
 			(rectangle
-				(start 7.62 -12.7)
-				(end 10.16 -15.24)
+				(start 6.35 -13.97)
+				(end 8.89 -16.51)
 				(stroke
 					(width 0)
 					(type default)
@@ -20497,8 +20555,8 @@
 				)
 			)
 			(rectangle
-				(start 7.62 -17.78)
-				(end 10.16 -20.32)
+				(start 6.35 -19.05)
+				(end 8.89 -21.59)
 				(stroke
 					(width 0)
 					(type default)
@@ -20508,7 +20566,7 @@
 				)
 			)
 			(text "3"
-				(at 8.89 3.81 0)
+				(at 7.62 5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -20516,7 +20574,7 @@
 				)
 			)
 			(text "6"
-				(at 8.89 -1.27 0)
+				(at 7.62 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -20524,7 +20582,7 @@
 				)
 			)
 			(text "4"
-				(at 8.89 -5.08 0)
+				(at 7.62 -5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -20532,7 +20590,7 @@
 				)
 			)
 			(text "5"
-				(at 8.89 -10.16 0)
+				(at 7.62 -10.16 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -20540,7 +20598,7 @@
 				)
 			)
 			(text "7"
-				(at 8.89 -13.97 0)
+				(at 7.62 -15.24 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -20548,7 +20606,7 @@
 				)
 			)
 			(text "8"
-				(at 8.89 -19.05 0)
+				(at 7.62 -20.32 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -20556,7 +20614,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 12.7 0)
+				(at -15.24 15.24 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20574,7 +20632,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 7.62 0)
+				(at -15.24 10.16 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20592,7 +20650,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 3.81 0)
+				(at -15.24 5.08 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20610,7 +20668,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 -1.27 0)
+				(at -15.24 0 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20628,7 +20686,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 19.05 0)
+				(at -15.24 22.86 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20646,7 +20704,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 16.51 0)
+				(at -15.24 20.32 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20664,7 +20722,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 -5.08 0)
+				(at -15.24 -5.08 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20682,7 +20740,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 -10.16 0)
+				(at -15.24 -10.16 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20700,7 +20758,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 -13.97 0)
+				(at -15.24 -15.24 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20718,7 +20776,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 -19.05 0)
+				(at -15.24 -20.32 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20736,7 +20794,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 -26.67 0)
+				(at -15.24 -27.94 0)
 				(length 2.54)
 				(name "SHIELD"
 					(effects
@@ -20754,7 +20812,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 -30.48 0)
+				(at -15.24 -33.02 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20772,7 +20830,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 -34.29 0)
+				(at -15.24 -35.56 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20790,7 +20848,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 -38.1 0)
+				(at -15.24 -40.64 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -20808,7 +20866,7 @@
 				)
 			)
 			(pin passive line
-				(at -13.97 -41.91 0)
+				(at -15.24 -43.18 0)
 				(length 2.54)
 				(name ""
 					(effects
@@ -33960,7 +34018,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB3_A_Molex_48406-0001_Horizontal_Stacked"
+		(property "Footprint" "Connector_WUT:USB3_A_Molex_48406-0001_Horizontal_Stacked"
 			(at 3.81 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)

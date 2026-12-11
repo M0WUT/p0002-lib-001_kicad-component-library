@@ -5223,7 +5223,7 @@
 		(property "Value" "Silvertel Ag6810"
 			(at 1.27 -11.43 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
